@@ -43,7 +43,7 @@ related_docs: [./MelisCmsPageAnalytics.md]
   module. It keeps a **New / Old toggle**: *Old* renders the legacy tool in an iframe
   (`/melis/react-tool-page?key=meliscms_page_analytics_display`), *New* is the React UI (default).
 - **Where in the menu.** Sidebar → **Marketing / Site Tools** group → **Page Analytics** (the
-  brick `route` is `/melis-marketing/meliscms-page-analytics`). The tool appears **only if the
+  brick `route` is `/melis-marketing/site-analytics`). The tool appears **only if the
   module is activated** (modular brick discovery, see §B5).
 - **Two native tabs inside the tool** (mirroring the legacy tool): **Analytics** (visits table)
   and **Settings** (provider selection + settings + custom JS). No drill-down — the visits view is
@@ -171,7 +171,7 @@ only.*
 |---|---|
 | Brick kind | **Native full-React** (with a New/Old legacy-iframe fallback) |
 | Brick id | `pageanalytics` (matches `brick.tsx` ⇄ `brick.manifest.json`) |
-| Manifest `route` | `/melis-marketing/meliscms-page-analytics` |
+| Manifest `route` | `/melis-marketing/site-analytics` |
 | `label` | `Page Analytics` |
 | `forwardKey` | `MelisCmsPageAnalytics/MelisCmsPageAnalyticsTool` |
 | `melisKey` (manifest / Old-view iframe) | `meliscms_page_analytics_display` |
@@ -197,7 +197,7 @@ window.__melisRegisterBrick?.({ id: 'pageanalytics', Component: PageAnalyticsPag
 
 Manifest (`public/ui-react/brick.manifest.json`):
 ```json
-{ "id": "pageanalytics", "route": "/melis-marketing/meliscms-page-analytics",
+{ "id": "pageanalytics", "route": "/melis-marketing/site-analytics",
   "label": "Page Analytics", "forwardKey": "MelisCmsPageAnalytics/MelisCmsPageAnalyticsTool",
   "melisKey": "meliscms_page_analytics_display", "entry": "brick.js", "persistent": true }
 ```
