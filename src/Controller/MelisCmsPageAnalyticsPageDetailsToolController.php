@@ -212,6 +212,10 @@ class MelisCmsPageAnalyticsPageDetailsToolController extends MelisAbstractAction
             $dataFilteredCount = $this->melisCmsPageAnalytcisTable()->getTotalFiltered();
             $tableData = $data;
             for($ctr = 0; $ctr < count($tableData); $ctr++) {
+                // La colonne n'est pas affichée : l'identifiant visiteur n'est pas renvoyé
+                // au navigateur BO.
+                unset($tableData[$ctr]['ph_session_id']);
+
                 // apply text limits
                 foreach($tableData[$ctr] as $vKey => $vValue)
                 {
