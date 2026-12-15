@@ -1,6 +1,6 @@
 {
   "id": "pageanalytics",
-  "route": "/melis-marketing/meliscms-page-analytics",
+  "route": "/melis-marketing/site-analytics",
   "label": "Page Analytics",
   "forwardKey": "MelisCmsPageAnalytics/MelisCmsPageAnalyticsTool",
   "melisKey": "meliscms_page_analytics_display",
